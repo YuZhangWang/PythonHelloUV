@@ -30,7 +30,7 @@
 | 原始目录 | `Python/46HelloUV` |
 | 早期聚合仓库 | [`Python-Demo`](https://github.com/YuZhangWang/Python-Demo) |
 | 独立仓库 | [`PythonHelloUV`](https://github.com/YuZhangWang/PythonHelloUV) |
-| 配套博客 | [uv Python 工程化示例](https://yuzhang.wang/project-python-hello-uv/) |
+| 配套博客 | [uv Python 工程化示例](https://yuzhang.wang/303-python-hello-uv/) |
 
 ## 目录结构
 
@@ -154,7 +154,7 @@ generate_input_vector(std::string func)
 
 ## 相关文章
 
-- 博客文章：[uv Python 工程化示例](https://yuzhang.wang/project-python-hello-uv/)
+- 博客文章：[uv Python 工程化示例](https://yuzhang.wang/303-python-hello-uv/)
 - GitHub 仓库：[PythonHelloUV](https://github.com/YuZhangWang/PythonHelloUV)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
