@@ -1,0 +1,28 @@
+# @author: YuZhangWang
+# @date: 2026-11-10 04:43:57
+# @link: https://yuzhang.wang/
+
+[project]
+name = "hello-uv"
+version = "0.1.0"
+description = "Four small Python examples managed as a reproducible uv project."
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "matplotlib>=3.11.2",
+    "pandas>=3.1.1",
+    "requests>=2.34.2",
+    "rich>=15.0.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
